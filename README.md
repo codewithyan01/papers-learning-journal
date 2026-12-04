@@ -6,7 +6,7 @@ This repository holds the proof documents behind the "Papers I've Studied" secti
 
 | Paper | Completed | Proof |
 |---|---|---|
-| Attention Is All You Need (Vaswani et al., 2017) | Nov 2026 | Papers Learning Journal (PDF, in proofs/) |
-| Language Models are Few-Shot Learners — GPT-3 (Brown et al., 2020) | Dec 2026 | Papers Learning Journal (PDF, in proofs/) |
-| Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks — RAG (Lewis et al., 2020) | Dec 2026 | Papers Learning Journal (PDF, in proofs/) |
+| Attention Is All You Need (Vaswani et al., 2017) | Nov 2026 | [Papers_Learning_Journal.pdf](proofs/Papers_Learning_Journal.pdf) |
+| Language Models are Few-Shot Learners — GPT-3 (Brown et al., 2020) | Dec 2026 | [Papers_Learning_Journal.pdf](proofs/Papers_Learning_Journal.pdf) |
+| Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks — RAG (Lewis et al., 2020) | Dec 2026 | [Papers_Learning_Journal.pdf](proofs/Papers_Learning_Journal.pdf) |
 | PyTorch Lesson 1 — tensors, autograd, training loop, nn.Module | Dec 2026 | [PyTorch_Lesson1_Reference.pdf](proofs/PyTorch_Lesson1_Reference.pdf) |
